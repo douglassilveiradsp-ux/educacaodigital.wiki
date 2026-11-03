@@ -95,22 +95,22 @@ Welcome to the educacaodigital wiki!
 
   <div class="card">
     <h2>Curso de Matemática</h2>
-    <p class="preco-antigo">De R$ 800,00</p>
-    <p class="preco-novo">Por R$ 399,00</p>
+    <p class="preco-antigo">De R$ 0,00</p>
+    <p class="preco-novo">Por R$ 0,00</p>
     <button>Saiba mais</button>
   </div>
 
   <div class="card">
     <h2>Informática Básica</h2>
-    <p class="preco-antigo">De R$ 500,00</p>
-    <p class="preco-novo">Por R$ 199,00</p>
+    <p class="preco-antigo">De R$ 0,00</p>
+    <p class="preco-novo">Por R$ ,0,00</p>
     <button>Matricular</button>
   </div>
 
 </section>
 
 <footer>
-  © 2025 - Seu Site de Cursos
+  © 2025 - testes
 </footer>
 
 </body>
